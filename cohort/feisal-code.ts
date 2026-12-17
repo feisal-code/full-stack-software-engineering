@@ -5,6 +5,7 @@ interface CohortMember {
   githubUrl?: string;
 }
 
+
 const me: CohortMember = {
   name: "Feisal",
   location: "Garissa, Kenya",
